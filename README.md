@@ -4,14 +4,14 @@ A simple Python repository that includes a multiplication table script and a mul
 
 ## Files
 
-- `Untitled-2.py`: A script that prompts the user to choose between generating a multiplication table or multiplying two numbers.
+- `multiplication_tool.py`: A script that prompts the user to choose between generating a multiplication table or multiplying two numbers.
 
 ## Usage
 
 Run the script with Python:
 
 ```bash
-python Untitled-2.py
+python multiplication_tool.py
 ```
 
 Then choose one of the following options:
