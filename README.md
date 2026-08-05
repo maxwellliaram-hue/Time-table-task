@@ -1,10 +1,10 @@
 # Time-table-task
 
-A simple Python repository that includes a multiplication table script.
+A simple Python repository that includes a multiplication table script and a multiplication calculator.
 
 ## Files
 
-- `Untitled-2.py`: A script that prompts the user for a number and prints its multiplication table from 1 to 10.
+- `Untitled-2.py`: A script that prompts the user to choose between generating a multiplication table or multiplying two numbers.
 
 ## Usage
 
@@ -14,4 +14,7 @@ Run the script with Python:
 python Untitled-2.py
 ```
 
-Enter any number when prompted to generate the multiplication table.
+Then choose one of the following options:
+
+1. Multiplication table: enter one number to display its table from 1 to 10.
+2. Multiplication calculator: enter two numbers to compute their product.
